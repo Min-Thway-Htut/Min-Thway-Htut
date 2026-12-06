@@ -1,7 +1,6 @@
 <h1 align="center">Hi, I'm Min Thway Htut 👋</h1>
 
 <p align="center">
-  Full-stack developer real-time web applications.<br/>
   MSc Web Engineering @ TU Chemnitz · Working student @ Fraunhofer IOSB
 </p>
 
