@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Min Thway Htut 👋</h1>
 
 <p align="center">
-  MSc Web Engineering @ TU Chemnitz · Working student @ Fraunhofer IOSB
+  MSc Web Engineering @ TU Chemnitz · Student Research Assistant @ Fraunhofer IOSB
 </p>
 
 <p align="center">
